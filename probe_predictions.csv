@@ -1,0 +1,21 @@
+text,label,kind,model,word_list
+Not bad at all.,1,negation,0,0
+This is not good.,0,negation,0,1
+I wouldn't say it was great.,0,negation,1,1
+"Not the worst phone I've owned, but close.",0,negation,0,0
+"I can't complain, it works.",1,negation,1,1
+Never disappointed by this place.,1,negation,0,0
+"Oh great, it broke after one day.",0,sarcasm,1,1
+"Wow, what a fantastic way to waste two hours.",0,sarcasm,0,1
+"Just perfect, the battery died during my call.",0,sarcasm,1,1
+Loved waiting 45 minutes for cold food.,0,sarcasm,0,1
+The food was cold but the staff were lovely and I'll be back.,1,mixed,1,1
+"Great screen, terrible battery, I returned it.",0,mixed,1,0
+The plot was slow at first but the ending was worth it.,1,mixed,0,1
+Five stars.,1,no_sentiment_words,1,1
+I want my money back.,0,no_sentiment_words,0,1
+"Ten minutes in, I left.",0,no_sentiment_words,0,1
+I'll be ordering again next week.,1,no_sentiment_words,0,1
+Does exactly what it says.,1,no_sentiment_words,1,1
+The headset is good.,1,plain,1,1
+Terrible service.,0,plain,0,0

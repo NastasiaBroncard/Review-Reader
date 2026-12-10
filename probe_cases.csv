@@ -1,0 +1,21 @@
+text,label,kind
+"Not bad at all.",1,negation
+"This is not good.",0,negation
+"I wouldn't say it was great.",0,negation
+"Not the worst phone I've owned, but close.",0,negation
+"I can't complain, it works.",1,negation
+"Never disappointed by this place.",1,negation
+"Oh great, it broke after one day.",0,sarcasm
+"Wow, what a fantastic way to waste two hours.",0,sarcasm
+"Just perfect, the battery died during my call.",0,sarcasm
+"Loved waiting 45 minutes for cold food.",0,sarcasm
+"The food was cold but the staff were lovely and I'll be back.",1,mixed
+"Great screen, terrible battery, I returned it.",0,mixed
+"The plot was slow at first but the ending was worth it.",1,mixed
+"Five stars.",1,no_sentiment_words
+"I want my money back.",0,no_sentiment_words
+"Ten minutes in, I left.",0,no_sentiment_words
+"I'll be ordering again next week.",1,no_sentiment_words
+"Does exactly what it says.",1,no_sentiment_words
+"The headset is good.",1,plain
+"Terrible service.",0,plain

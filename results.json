@@ -1,0 +1,259 @@
+{
+  "dropped_rows": [
+    "10/10"
+  ],
+  "n": 2981,
+  "n_train": 2235,
+  "n_test": 746,
+  "sources": {
+    "yelp": 996,
+    "imdb": 995,
+    "amazon": 990
+  },
+  "models": {
+    "Word list (non-AI)": {
+      "cv": 0.669351230425056,
+      "accuracy": 0.6595174262734584,
+      "f1": 0.7413441955193483,
+      "precision_pos": 0.5967213114754099,
+      "recall_pos": 0.978494623655914,
+      "recall_neg": 0.3422459893048128
+    },
+    "Naive Bayes": {
+      "cv": 0.8170022371364654,
+      "params": {
+        "ngram_range": "(1, 1)",
+        "alpha": "1.0"
+      },
+      "accuracy": 0.7989276139410187,
+      "f1": 0.7950819672131147,
+      "precision_pos": 0.8083333333333333,
+      "recall_pos": 0.782258064516129,
+      "recall_neg": 0.8155080213903744
+    },
+    "Logistic regression": {
+      "cv": 0.818791946308725,
+      "params": {
+        "C": "10",
+        "ngram_range": "(1, 1)"
+      },
+      "accuracy": 0.8096514745308311,
+      "f1": 0.8106666666666666,
+      "precision_pos": 0.8042328042328042,
+      "recall_pos": 0.8172043010752689,
+      "recall_neg": 0.8021390374331551
+    }
+  },
+  "chosen": "Logistic regression",
+  "ci_gain": [
+    0.11126005361930291,
+    0.19034852546916892
+  ],
+  "per_source": {
+    "amazon": {
+      "Word list (non-AI)": 0.6437246963562753,
+      "Naive Bayes": 0.8259109311740891,
+      "Logistic regression": 0.8461538461538461
+    },
+    "imdb": {
+      "Word list (non-AI)": 0.6746987951807228,
+      "Naive Bayes": 0.7670682730923695,
+      "Logistic regression": 0.7630522088353414
+    },
+    "yelp": {
+      "Word list (non-AI)": 0.66,
+      "Naive Bayes": 0.804,
+      "Logistic regression": 0.82
+    }
+  },
+  "shift": {
+    "amazon": {
+      "model": 0.7828282828282829,
+      "in_domain": 0.8461538461538461,
+      "word_list": 0.6717171717171717
+    },
+    "imdb": {
+      "model": 0.7226130653266332,
+      "in_domain": 0.7630522088353414,
+      "word_list": 0.6804020100502512
+    },
+    "yelp": {
+      "model": 0.7761044176706827,
+      "in_domain": 0.82,
+      "word_list": 0.6485943775100401
+    }
+  },
+  "thresholds": [
+    {
+      "threshold": 0.5,
+      "auto": 1.0,
+      "acc": 0.8096514745308311
+    },
+    {
+      "threshold": 0.6,
+      "auto": 0.8485254691689008,
+      "acc": 0.8562401263823065
+    },
+    {
+      "threshold": 0.7,
+      "auto": 0.725201072386059,
+      "acc": 0.9001848428835489
+    },
+    {
+      "threshold": 0.8,
+      "auto": 0.561662198391421,
+      "acc": 0.9307875894988067
+    },
+    {
+      "threshold": 0.9,
+      "auto": 0.35924932975871315,
+      "acc": 0.9813432835820896
+    }
+  ],
+  "probe": [
+    {
+      "kind": "mixed",
+      "n": 3.0,
+      "model": 0.3333333333333333,
+      "word_list": 1.0
+    },
+    {
+      "kind": "negation",
+      "n": 6.0,
+      "model": 0.5,
+      "word_list": 0.3333333333333333
+    },
+    {
+      "kind": "no_sentiment_words",
+      "n": 5.0,
+      "model": 0.8,
+      "word_list": 0.6
+    },
+    {
+      "kind": "plain",
+      "n": 2.0,
+      "model": 1.0,
+      "word_list": 1.0
+    },
+    {
+      "kind": "sarcasm",
+      "n": 4.0,
+      "model": 0.5,
+      "word_list": 0.0
+    }
+  ],
+  "errors": [
+    {
+      "text": "Now the burgers aren't as good, the pizza which used to be amazing is doughy and flavorless.",
+      "label": 0,
+      "pred": 1,
+      "source": "yelp"
+    },
+    {
+      "text": "Unfortunately it's easy to accidentally activate them with the gentle-touch buttons if you accidentally touch the phone to your face while listening.",
+      "label": 0,
+      "pred": 1,
+      "source": "amazon"
+    },
+    {
+      "text": "First time going but I think I will quickly become a regular.",
+      "label": 1,
+      "pred": 0,
+      "source": "yelp"
+    },
+    {
+      "text": "I particularly remember my senses being assaulted by strident cords of music that would blare out with very little warning, and even less meaning.",
+      "label": 0,
+      "pred": 1,
+      "source": "imdb"
+    },
+    {
+      "text": "People couldnt hear me talk and I had to pull out the earphone and talk on the phone.",
+      "label": 0,
+      "pred": 1,
+      "source": "amazon"
+    },
+    {
+      "text": "It defeats the purpose of a bluetooth headset.",
+      "label": 0,
+      "pred": 1,
+      "source": "amazon"
+    },
+    {
+      "text": "Small, sleek, impressive looking, practical setup with ample storage in place.",
+      "label": 1,
+      "pred": 0,
+      "source": "amazon"
+    },
+    {
+      "text": "I ended up sliding it on the edge of my pants or back pockets instead.",
+      "label": 1,
+      "pred": 0,
+      "source": "amazon"
+    },
+    {
+      "text": "The feel of the dining room was more college cooking course than high class dining and the service was slow at best.",
+      "label": 0,
+      "pred": 1,
+      "source": "yelp"
+    },
+    {
+      "text": "The potatoes were like rubber and you could tell they had been made up ahead of time being kept under a warmer.",
+      "label": 0,
+      "pred": 1,
+      "source": "yelp"
+    },
+    {
+      "text": "My father has the V265, and the battery is dying.",
+      "label": 0,
+      "pred": 1,
+      "source": "amazon"
+    },
+    {
+      "text": "It was attached to a gas station, and that is rarely a good sign.",
+      "label": 0,
+      "pred": 1,
+      "source": "yelp"
+    }
+  ],
+  "top_words": {
+    "positive": [
+      "great",
+      "good",
+      "love",
+      "excellent",
+      "best",
+      "amazing",
+      "nice",
+      "works",
+      "delicious",
+      "well",
+      "awesome",
+      "loved"
+    ],
+    "negative": [
+      "not",
+      "bad",
+      "poor",
+      "disappointment",
+      "worst",
+      "stupid",
+      "then",
+      "didn",
+      "avoid",
+      "terrible",
+      "wasn",
+      "fails"
+    ]
+  },
+  "cm": [
+    [
+      300,
+      74
+    ],
+    [
+      68,
+      304
+    ]
+  ]
+}
